@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env*
+*.spp
+*.log
+*.zip
+*.json
+!upstream.json
+sp_ai_view_tools/upstream/
+build/
